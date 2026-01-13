@@ -1,0 +1,124 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+* {
+    box-sizing: inherit;
+    user-select: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn-container {
+    display: flex;
+    align-items: center;           
+    justify-content: center;
+    gap: 10%;
+    width: 100%; 
+    height: 100%;
+}
+
+.btn1, .btn2, .btn3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    height: 70%;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #757575;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+
+    &:hover {
+        background-color: #757575e3;
+        transform: scale(1.05);
+    }
+}
+
+.stats-main-hub {
+    position: absolute;
+    top: 1%;
+    left: 70%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 12px 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+
+.xp-wrapper {
+    width: 180px;
+}
+
+.level-display {
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 4px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.xp-bar-container {
+    width: 100%;
+    height: 10px;
+    background: #333;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#xp-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: #007bff;
+    transition: width 0.5s ease-out;
+}
+
+.xp-stats {
+    color: #bbb;
+    font-size: 10px;
+    text-align: right;
+    margin-top: 2px;
+}
+
+.stats-divider {
+    width: 1px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.money-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.money-icon {
+    width: 24px;
+    height: 24px;
+}
+
+#money-amount {
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+}

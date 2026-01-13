@@ -1,0 +1,39 @@
+DZIALAMY NA: XAMPP
+OBRAZKI DO INSTALACJI SĄ W TYM FOLDERZE CO TEN PLIK
+
+
+
+
+
+
+
+
+1. Stwórz Baze danych: CARD_OPENER
+
+
+
+2. Wpisz w SQL:
+
+CREATE TABLE IF NOT EXISTS `users` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `exp` int(11) DEFAULT 0,
+  `balance` int(11) DEFAULT 0,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+
+INSERT INTO `users` (`id`, `exp`, `balance`, `collection`, `eq`) 
+VALUES (1, 0, 1500, 'Twoja kolekcja tutaj', 'Twoje wyposażenie tutaj') 
+ON DUPLICATE KEY UPDATE 
+    exp = 0, 
+    balance = 1500, 
+    collection = VALUES(collection), 
+    eq = VALUES(eq);
+
+
+
+3. Wrzuc caly ten projekt (OPENER-KART) do: C:\xampp\htdocs
+
+
+
+4. wpisz w przeglądarke: http://localhost/OPENER-KART/html/glownastrona.html
